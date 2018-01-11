@@ -1,6 +1,6 @@
 CR de la réunion du 11/01
 
-**Présent ** : Groupe de Projet + Tuteur
+**Présent** : Groupe de Projet + Tuteur
 
 **Traitement Automatique des Langues (TAL)**
 Objectifs : Diviser les sentiments en deux catégories : positif et négatif. Possibilité d’étendre à neutre, ironique, etc. Analyser l’efficacité de l’algorithme (échantillonnage, matrice de confusion)
